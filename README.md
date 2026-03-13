@@ -1,16 +1,112 @@
-# React + Vite
+# Citizen Grievance Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered civic complaint platform built on Salesforce that automates complaint classification, urgency scoring, and department escalation. Built for the AGENT X Asian Tech National Salesforce Hackathon 2025.
 
-Currently, two official plugins are available:
+**Achievement:** 1st Place, Smart City Domain - AGENT X National Salesforce Hackathon (200+ teams)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## About the Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Citizens often face delays when reporting civic issues because complaints are manually reviewed, misrouted, or duplicated across departments. This platform automates the entire process.
 
-## Expanding the ESLint configuration
+When a citizen submits a complaint through the web form, an AI agent takes over. It checks for duplicate complaints, calculates an urgency score based on the issue type and description, and automatically decides which department to escalate it to. The system then tracks accountability and sends real-time status updates back to the citizen.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Features
+
+**Citizen Side**
+- Submit civic complaints through a simple web form
+- Real-time status updates on complaint progress
+- Transparent resolution tracking
+
+**AI Agent (Automated)**
+- Duplicate complaint detection
+- Urgency score calculation based on issue content
+- Automatic department routing and escalation priority
+- No human intervention required for classification
+
+**Admin and Department Side**
+- Automated department accountability tracking
+- Complaint status management via Salesforce Flow
+- Dashboard to monitor resolution timelines
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Platform | Salesforce |
+| AI Agent | Salesforce AgentForce |
+| Automation | Salesforce Flow |
+| Data | Salesforce Objects and Records |
+| Interface | Salesforce Web Form |
+
+---
+
+## How It Works
+
+```
+Citizen submits complaint
+        |
+        v
+AI Agent checks for duplicates
+        |
+        v
+Urgency score calculated
+        |
+        v
+Department automatically assigned
+        |
+        v
+Status tracked and updated in real time
+        |
+        v
+Citizen notified of resolution
+```
+
+---
+
+## Setup and Deployment
+
+This project runs entirely on the Salesforce platform.
+
+```
+1. Set up a Salesforce Developer Org
+2. Configure AgentForce with the provided prompt templates
+3. Import the Flow definitions
+4. Set up the web form connected to Salesforce objects
+5. Configure department routing rules in the Flow
+```
+
+> Note: A Salesforce Developer account is required to run this project locally.
+
+---
+
+## Team
+
+| Name | Role |
+|---|---|
+| Tella Sindhu Priya | Project Lead |
+
+BVRIT Narsapur
+
+Built at AGENT X Asian Tech National Salesforce Hackathon 2025
+
+---
+
+## Future Enhancements
+
+- Multilingual complaint submission for broader citizen access
+- Mobile app for complaint tracking
+- Integration with government department APIs for faster resolution
+- Historical data analytics for identifying recurring civic issues
+- SMS notifications for citizens without smartphones
+
+---
+
+## Acknowledgements
+
+Built at the AGENT X Asian Tech National Salesforce Hackathon 2026, Smart City Domain. Secured 1st Place among 200 plus competing teams.
